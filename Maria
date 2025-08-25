@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maria Theresa Alcaria - Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Roboto', sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+      background-color: #f5f5f5;
+      color: #333;
+    }
+
+    header {
+      background-color: #2c3e50;
+      color: #fff;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin-bottom: 20px;
+    }
+
+    header a {
+      display: inline-block;
+      background-color: #3498db;
+      color: #fff;
+      padding: 12px 25px;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #2c3e50;
+      margin-bottom: 20px;
+      font-size: 2rem;
+    }
+
+    .skills, .experience {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .skill-item, .exp-item {
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .contact-form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .contact-form input, .contact-form textarea {
+      padding: 12px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      width: 100%;
+      font-size: 1rem;
+    }
+
+    .contact-form button {
+      padding: 12px;
+      border: none;
+      border-radius: 5px;
+      background-color: #3498db;
+      color: #fff;
+      font-size: 1rem;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    footer {
+      background-color: #2c3e50;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+
+    @media (min-width: 768px) {
+      .skills, .experience {
+        flex-direction: row;
+        flex-wrap: wrap;
+      }
+
+      .skill-item, .exp-item {
+        flex: 1 1 45%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header / Landing -->
+  <header>
+    <h1>Maria Theresa Alcaria</h1>
+    <p>Customer Service & Operations Specialist | BPO, E-commerce, Dispatching</p>
+    <a href="#contact">Contact Me</a>
+  </header>
+
+  <!-- About Me -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>With nearly 4 years in BPO customer service, I have developed strong problem-solving skills, attention to detail, and the ability to manage multiple stakeholders effectively. My experience spans handling cold and warm calls, scheduling deliveries and appointments, and providing e-commerce support for Shopify stores.</p>
+  </section>
+
+  <!-- Experience & Skills -->
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="experience">
+      <div class="exp-item">
+        <h3>Dispatcher (BPO Customer Service)</h3>
+        <ul>
+          <li>Handling cold and warm transfer calls</li>
+          <li>Resolving customer inquiries and concerns</li>
+          <li>Scheduling deliveries and appointments</li>
+          <li>Coordinating with stores and clients for logistics issues</li>
+        </ul>
+      </div>
+      <div class="exp-item">
+        <h3>E-commerce Customer Support (Shopify)</h3>
+        <ul>
+          <li>Assisting customers with orders, returns, and inquiries</li>
+          <li>Ensuring smooth online shopping experiences</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill-item">Customer Service & Support</div>
+      <div class="skill-item">Cold & Warm Call Handling</div>
+      <div class="skill-item">Scheduling & Logistics Coordination</div>
+      <div class="skill-item">Email Communication</div>
+      <div class="skill-item">Shopify & E-commerce Platforms</div>
+      <div class="skill-item">Problem-Solving & Stakeholder Management</div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Maria Theresa Alcaria. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
